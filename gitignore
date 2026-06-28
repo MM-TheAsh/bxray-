@@ -1,0 +1,28 @@
+# Burp exports — never commit target data
+*.xml
+*.burp
+
+# Output directories
+out/
+output/
+recon_out/
+results/
+/tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
